@@ -1,0 +1,8 @@
+{
+  "best_model": "RandomForest",
+  "cv_scores": {
+    "LogisticRegression": 0.9602,
+    "RandomForest": 0.9698499999999999
+  },
+  "test_accuracy": 0.9699
+}
